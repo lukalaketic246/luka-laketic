@@ -1,0 +1,15 @@
+[project]
+name = "mini-projekat-1-Luka-Laketic"
+version = "0.1.0"
+description = "Refaktoring obrade rezervacija"
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.pytest.ini_options]
+python_files = ["test_*.py"]
+
+[tool.ruff]
+line-length = 88
